@@ -3,9 +3,11 @@
 The weekly autopilot reads this file first, follows the CURRENT CADENCE, and updates the LOG and, when a decision point is reached, the cadence itself.
 
 ## CURRENT CADENCE
-Mode: TEST_2_PER_DAY (started 2026-10-23, at the owner's request)
-- Every day 10:00 AM America/Denver: quote-card POST
-- Every day 6:00 PM America/Denver: REEL (no voiceover)
+Mode: REELS_ONLY_2_PER_DAY (started 2026-11-04, owner decision: quote cards get no traction, only Reels do)
+- Every day 10:00 AM America/Denver: REEL
+- Every day 6:00 PM America/Denver: REEL
+- NO quote-card posts. Do not render or schedule cards (generate.py is kept only in case the owner asks for them again).
+- No voiceover.
 - BRAND VOICE (owner, 2026-10-29, applies to Reels AND quote cards): hard GRIND MODE. Everyone doubted you, prove them wrong, outwork them, revenge-through-results, lock in, stay hungry, silence the doubters. Aggressive and defiant, not soft or gentle. Light censored profanity is OK in a minority of posts ("F*ck the excuses"), always censored with *, never slurs or attacks on real people. Sunday stays a rest theme but in fighter language (recover, sharpen, come back colder).
 - MUSIC (owner, 2026-10-29): dark grind-mode trap beat. reel.py default music_style "grind": dark drone + bell intro with impact on frame 1, beat drops when the quote starts (distorted 808, hard kick, clap, hat rolls). Never the old soft/pad music.
 - EVERYTHING TYPEWRITER (owner, 2026-10-29): hook, quote and end card all type out (reel.py does this).
@@ -17,7 +19,7 @@ Mode: TEST_2_PER_DAY (started 2026-10-23, at the owner's request)
 Mode: DAILY_MIX
 - Fri 10:00 AM Reel, Sat 10:00 AM card, Sun 6:00 PM Reel, Mon 10:00 AM card, Tue 6:00 PM card, Wed 6:00 PM Reel, Thu 10:00 AM card
 
-## THE TEST
+## THE TEST (superseded 2026-11-03: owner cut cards; next test is 10 AM vs 6 PM Reels)
 - The owner started 2-per-day immediately, so there is no 1-per-day baseline week. The test checks for saturation instead.
 - Test: two weeks of 2-per-day, 2026-10-23 to 2026-11-05 (week 1 = Oct 23-29, week 2 = Oct 30-Nov 5).
 - Decision run: the Thursday run on 2026-11-05 (or the first run after it with a full 2 weeks of data).
@@ -39,3 +41,4 @@ Mode: DAILY_MIX
 - 2026-10-29: Owner asked for more emotional hooks. Rewrote hooks on the Oct 30 - Nov 5 Reels, hook now shows 1.6 s (typing 1.7-4.7 s), still 7.1 s total; re-rendered and swapped in Metricool.
 - 2026-10-29: Owner: 'everything typewriter', music 'horrible' -> dark grind trap, messages 'more grind, everyone doubted you'. Rebuilt reel.py (typed hook + end card, new grind_track), rewrote all Oct 30 - Nov 5 Reels and quote cards in grind voice, swapped all 14 in Metricool.
 - 2026-10-29: Owner: hook 2 s, shorter outro, post the Monday 'Nobody believed in you' Reel tonight. Posted it ~8:20 PM; new Monday 6 PM Reel 'They wrote you off last year.' All week's Reels re-rendered with the new timing.
+- 2026-11-03: Owner: 'the cards aren't getting any traction, just the reels.' Matches week 1 data (cards avg 0.6 reach vs Reels ~47; Metricool analytics not updated since Oct 28). Cut quote cards. Nov 4 and Nov 5 10 AM cards replaced with Reels. From the next weekly run on, the cadence is 2 Reels a day (10 AM + 6 PM). Next decision (Thu Nov 12 run): compare 10 AM vs 6 PM Reel reach. If the 10 AM Reels average under half of the 6 PM ones, or 6 PM reach drops more than 30% vs before the switch, go to 1 Reel a day at 6 PM.
