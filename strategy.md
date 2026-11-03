@@ -8,16 +8,16 @@ Mode: REELS_ONLY_2_PER_DAY (started 2026-11-04, owner decision: quote cards get 
 - Every day 6:00 PM America/Denver: REEL
 - NO quote-card posts. Do not render or schedule cards (generate.py is kept only in case the owner asks for them again).
 - No voiceover.
-- BRAND VOICE (owner, 2026-10-29, applies to Reels AND quote cards): hard GRIND MODE. Everyone doubted you, prove them wrong, outwork them, revenge-through-results, lock in, stay hungry, silence the doubters. Aggressive and defiant, not soft or gentle. Light censored profanity is OK in a minority of posts ("F*ck the excuses"), always censored with *, never slurs or attacks on real people. Sunday stays a rest theme but in fighter language (recover, sharpen, come back colder).
+- BRAND VOICE (owner, 2026-10-29, applies to all content): hard GRIND MODE. Everyone doubted you, prove them wrong, outwork them, revenge-through-results, lock in, stay hungry, silence the doubters. Aggressive and defiant, not soft or gentle. Light censored profanity is OK in a minority of posts ("F*ck the excuses"), always censored with *, never slurs or attacks on real people. Sunday stays a rest theme but in fighter language (recover, sharpen, come back colder).
 - MUSIC (owner, 2026-10-29): dark grind-mode trap beat. reel.py default music_style "grind": dark drone + bell intro with impact on frame 1, beat drops when the quote starts (distorted 808, hard kick, clap, hat rolls). Never the old soft/pad music.
 - EVERYTHING TYPEWRITER (owner, 2026-10-29): hook, quote and end card all type out (reel.py does this).
 - REEL TIMING (owner, 2026-10-29): hook on screen 2.0 s, quote types 2.1-5.1 s, holds to 6.55 s, SHORT outro 6.55-7.1 s. Beat drops at 2.1 s.
 - REEL HOOKS (owner, 2026-10-29): hooks must be EMOTIONAL, not instructional. Speak to a feeling the viewer has right now: guilt, regret, lost time, self-doubt, being unseen, almost quitting (e.g. "You promised yourself this weekend would be different.", "How many 'next weeks' have you already lost?", "For the days you almost didn't show up."). Avoid flat openers like "Read this..." or "Send this to...". Max 9 words.
 - REEL FORMAT (owner, 2026-10-30): exactly 7.1 seconds, quote typed out with a typewriter effect (reel.py does both), and a TRENDING Instagram audio attached in Metricool via instagramData.audioConfiguration {"audioId":"<song title artist>","audioVolume":100,"videoVolume":0}. Each run, web-search this week's trending Instagram Reels audio and pick tracks that fit motivational/discipline content; vary tracks across the week. If Metricool rejects a track (ambiguous match, or not available to this account), retry with the numeric id it lists or the next track; never leave a Reel scheduled without audio unless every option fails, and say so.
 
-## FALLBACK CADENCE (use if the test fails)
-Mode: DAILY_MIX
-- Fri 10:00 AM Reel, Sat 10:00 AM card, Sun 6:00 PM Reel, Mon 10:00 AM card, Tue 6:00 PM card, Wed 6:00 PM Reel, Thu 10:00 AM card
+## FALLBACK CADENCE (use if 2 Reels/day saturates)
+Mode: REELS_ONLY_1_PER_DAY
+- Every day 6:00 PM America/Denver: REEL. No cards.
 
 ## THE TEST (superseded 2026-11-03: owner cut cards; next test is 10 AM vs 6 PM Reels)
 - The owner started 2-per-day immediately, so there is no 1-per-day baseline week. The test checks for saturation instead.
